@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0d1526" />
+  <meta name="description" content="A festive interactive Mystery Christmas Date Night adventure through Dallas." />
+  <title>Mystery Christmas Date Night</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1526'/%3E%3Crect x='14' y='24' width='36' height='28' rx='4' fill='%23c81e36'/%3E%3Crect x='11' y='18' width='42' height='10' rx='3' fill='%23e02b45'/%3E%3Crect x='28' y='18' width='8' height='34' fill='%23f5c85b'/%3E%3Crect x='14' y='34' width='36' height='6' fill='%23f5c85b'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game-shell" aria-label="Mystery Christmas Date Night Game">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Persistent top-right utility bar (hidden in screenshot mode) -->
+    <div id="top-controls" class="top-controls">
+      <button id="btn-mute" class="icon-btn" type="button" aria-label="Toggle sound" title="Toggle Sound">
+        <span id="mute-icon" aria-hidden="true">🔊</span>
+      </button>
+    </div>
+
+    <!-- Interactive HUD / UI Overlay Layer -->
+    <div id="ui-layer" class="ui-layer"></div>
+
+    <!-- Theatrical Velvet Curtain Transition Layer -->
+    <div id="curtain-overlay" class="curtain-overlay" aria-hidden="true">
+      <div class="curtain-panel curtain-left"></div>
+      <div class="curtain-panel curtain-right"></div>
+      <div class="curtain-badge" id="curtain-badge"></div>
+    </div>
+
+    <!-- Camera Flash Overlay -->
+    <div id="flash-overlay" class="flash-overlay" aria-hidden="true"></div>
+  </main>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
